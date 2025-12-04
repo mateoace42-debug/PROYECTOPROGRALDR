@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "arduino1", "arduino1\arduino1.vcxproj", "{C410AD5C-3505-4F1C-9FBA-655E01166E4D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Debug|x64.ActiveCfg = Debug|x64
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Debug|x64.Build.0 = Debug|x64
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Debug|x86.ActiveCfg = Debug|Win32
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Debug|x86.Build.0 = Debug|Win32
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Release|x64.ActiveCfg = Release|x64
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Release|x64.Build.0 = Release|x64
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Release|x86.ActiveCfg = Release|Win32
+		{C410AD5C-3505-4F1C-9FBA-655E01166E4D}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF8982AB-D9FF-4676-BDF0-F77C9C6D0C30}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,5 @@
+﻿  arduino1.cpp
+C:\Users\Mat\Documents\Progra\arduino1\arduino1\raygui.h(2654,46): warning C4267: '=': conversión de 'size_t' a 'int'; posible pérdida de datos
+  (compilando archivo de origen "arduino1.cpp")
+  
+  arduino1.vcxproj -> C:\Users\Mat\Documents\Progra\arduino1\x64\Debug\arduino1.exe
